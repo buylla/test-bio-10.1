@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test del Tema 10</title>
+<meta name="claude:search" content="Examen tipo test de genética básica en español, con 30 preguntas de 4 opciones. Se responde en la página, los fallos restan 0,33 y la nota sale sobre 10, con la explicación de cada pregunta. Fondo claro con cabecera morada y una hoja de respuestas en forma de guisantes. También: quiz, cuestionario, simulacro de examen, genética mendeliana.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150d1f);--ink:light-dark(#1f1429,#f1eaf7);--soft:light-dark(#5d5168,#b9abc6);--line:light-dark(#d9d0e2,#43324f);--pick:light-dark(#f1e8f9,#33204a);--field:#4a2077;--acc:light-dark(#4a2077,#c79bf2);--pea:#f4c531;--ok:light-dark(#17692f,#7fd896);--okbg:light-dark(#e5f5e8,#143020);--no:light-dark(#a8201a,#ff9d94);--nobg:light-dark(#fdebe9,#401a1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding:20px 0 96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+.in{max-width:1040px;margin:auto;padding-inline:max(16px,4vw)}
+button{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:44px;padding:10px 20px;border-radius:24px;border:2px solid var(--field);background:var(--field);color:#fff;cursor:pointer}
+button.alt{background:none;color:var(--ink);border-color:var(--line)}
+:focus-visible{outline:3px solid var(--pea);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--field);color:#fff;padding-block:clamp(26px,5vw,52px)}
+header .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:28px 48px;align-items:center}
+h1{font-size:clamp(34px,6vw,50px)}
+header p{margin:12px 0 0;max-width:44ch}
+.peas{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;background:#5f9440;padding:16px;border-radius:44px}
+.peas a{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:clamp(13px,2.4vw,15px);text-decoration:none;color:#fff;background:#3f6b27}
+.peas a.on{background:var(--pea);color:#2a1b00}
+.peas a.ok{background:#fff;color:#17692f}.peas a.no{background:#a8201a;color:#fff;border-radius:38% 62% 45% 55%/60% 42% 58% 40%}
+@media(max-width:480px){.peas{grid-template-columns:repeat(6,minmax(0,1fr));border-radius:34px}}
+</style>
+<header><div class="in"><div><h1>Test del Tema 10</h1>
+<p>Conceptos generales de genética, primera parte (10.1 a 10.3). 30 preguntas, 4 opciones y una sola correcta.</p>
+<p><b>Acierto: +1. Fallo: −0,33. En blanco: 0.</b> La nota se pasa a sobre 10.</p></div>
+<nav class="peas" id="peas" aria-label="Hoja de respuestas"></nav></div></header>
+<style>
+#res{background:var(--pea);color:#241700;padding-block:clamp(26px,4vw,44px)}
+#res .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:22px 48px;align-items:center}
+.nota{font:600 clamp(76px,16vw,128px)/.95 Fraunces,Georgia,serif}.nota small{font-size:.3em}
+#res p{margin:6px 0}#res button.alt{color:#241700;border-color:#241700}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin-top:10px}.bl i{grid-column:1/-1;height:10px;border-radius:5px;background:#c99a10;overflow:hidden}.bl i b{display:block;height:100%;background:var(--field)}
+</style>
+<section id="res" hidden tabindex="-1" aria-label="Resultado"><div class="in"><div><div class="nota"><span id="nota"></span><small> / 10</small></div><p id="cuenta"></p><p id="detalle"></p></div>
+<div><div id="bloques"></div><div class="acts"><button id="solo" class="alt" type="button">Ver solo fallos y blancos</button><button id="otra" type="button">Repetir el test</button></div></div></div></section>
+<style>
+main{padding-block:12px 130px}
+main h2{font-size:clamp(25px,4vw,32px);margin:44px 0 4px}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:26px 0 22px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;max-width:800px}
+h2+fieldset{border:0}
+legend{float:left;font-weight:700;font-size:18px;padding:0;margin-bottom:8px;width:100%}
+legend+*{clear:both}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 14px;border:2px solid var(--line);border-radius:14px;cursor:pointer;min-height:48px}
+label:has(:checked){border-color:var(--acc);background:var(--pick)}
+label:has(:focus-visible){outline:3px solid var(--pea);outline-offset:2px}
+input{appearance:none;width:22px;height:22px;flex:none;margin:2px 0 0;border:2px solid var(--soft);border-radius:50%;outline:0}
+input:checked{border:7px solid var(--acc)}
+label span{flex:1}label em{font-style:normal;font-weight:700;font-size:14px;padding-top:2px}
+.done label{cursor:default}.done label.ok{border-color:var(--ok);background:var(--okbg)}.done label.no{border-color:var(--no);background:var(--nobg)}
+label.ok em{color:var(--ok)}label.no em{color:var(--no)}
+.clr{justify-self:start;background:none;border:0;color:var(--soft);padding:6px 4px;text-decoration:underline;font-weight:400}
+.why{margin:4px 0 0;padding:4px 2px}.why b:first-child{margin-right:4px}.why small{display:block;color:var(--soft);font-size:15px;margin-top:4px}
+#bar{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-block:10px}
+#bar .in{display:flex;gap:10px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap}#bar p{margin:0}#ask{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+</style>
+<main class="in" id="qs"><p>Cargando las preguntas…</p></main>
+<div id="bar"><div class="in"><p id="prog" aria-live="polite"></p><button id="fin" type="button">Corregir el test</button><div id="ask" hidden><p id="askt"></p><button id="si" type="button">Corregir ya</button><button id="nos" type="button" class="alt">Seguir</button></div></div></div>
+<script>{
+/* q: pregunta · o: opciones, la primera es la correcta · w: explicación · p: página de los apuntes */
+const B=['Terminología básica','Genética mendeliana','Modificaciones de los principios mendelianos'];
+const Q=[
+{b:0,q:'¿Qué es un locus?',o:['El lugar concreto que ocupa un gen en un cromosoma','Cada una de las versiones que puede tener un mismo gen','El conjunto de genes que lleva un gameto haploide','La pareja que forman dos cromosomas homólogos'],w:'Locus es la posición del gen. Las versiones de un gen se llaman alelos.',p:2},
+{b:0,q:'¿Qué contiene el cariotipo humano normal?',o:['22 pares de autosomas y un par de cromosomas sexuales','23 pares de autosomas y un par de cromosomas sexuales','22 pares de cromosomas sexuales y un par de autosomas','44 pares de autosomas y un par de cromosomas sexuales'],w:'22 pares de autosomas más el par sexual (XX o XY) suman 23 pares, es decir, 46 cromosomas.',p:3},
+{b:0,q:'Una madre afectada, con un alelo afectado dominante y otro normal, tiene hijos con un padre no afectado. ¿Qué probabilidad tiene cada hijo de estar afectado?',o:['Un 50 %, sea cual sea su sexo','Un 25 %, sea cual sea su sexo','Un 50 % si es varón y un 0 % si es mujer','Un 100 %, porque el alelo es dominante'],w:'La madre transmite al azar uno de sus dos alelos. Al ser autosómico, el sexo del hijo no influye.',p:4},
+{b:0,q:'¿Qué datos corresponden al genoma mitocondrial humano?',o:['16,6 kb y 37 genes','3.300 Mb y unos 22.000 genes','16,6 Mb y unos 22.000 genes','3.300 kb y 37 genes'],w:'El mitocondrial es diminuto: 16,6 kb y 37 genes. Los 3.300 Mb y unos 22.000 genes son del genoma nuclear.',p:5},
+{b:0,q:'¿Cómo se reparten los 37 genes mitocondriales?',o:['13 codifican proteínas, 22 son de ARNt y 2 de ARNr','22 codifican proteínas, 13 son de ARNt y 2 de ARNr','13 codifican proteínas, 2 son de ARNt y 22 de ARNr','2 codifican proteínas, 22 son de ARNt y 13 de ARNr'],w:'2 de ARNr + 22 de ARNt + 13 de proteínas = 37.',p:5},
+{b:0,q:'¿Qué parte del genoma nuclear corresponde a genes y secuencias relacionadas con ellos?',o:['Alrededor del 25 %','Alrededor del 75 %','Alrededor del 60 %','Alrededor del 90 %'],w:'El otro 75 % es ADN no relacionado con genes. Además, dentro de ese 25 % solo un 10 % es codificante.',p:5},
+{b:0,q:'¿Qué significa que un organismo sea heterocigoto para un locus?',o:['Que ha heredado dos alelos diferentes en ese locus','Que ha heredado dos alelos idénticos en ese locus','Que tiene una sola copia del gen en ese locus','Que tiene dos genes distintos en dos loci'],w:'Dos alelos diferentes (Aa) es heterocigoto. Dos idénticos (AA o aa) es homocigoto.',p:6},
+{b:0,q:'Una planta tiene flores moradas, que es el fenotipo dominante. ¿Qué se puede decir de su genotipo?',o:['Que puede ser AA o Aa','Que es AA con seguridad','Que es Aa con seguridad','Que puede ser Aa o aa'],w:'Un mismo fenotipo puede venir de genotipos distintos. Solo la flor blanca tiene genotipo seguro: aa.',p:6},
+{b:1,q:'¿De qué habló Mendel en 1866?',o:['De unidades elementales de herencia emparejadas','De genes situados en los cromosomas del núcleo','De alelos letales que alteran las proporciones','De una tabla para calcular la descendencia'],w:'Llamó «unidades» a lo que hoy son los genes; el término «gen» aún no existía. La tabla es de Punnett, y los alelos letales, de Cuénot.',p:7},
+{b:1,q:'Se cruzan una planta PP de flores púrpuras y una pp de flores blancas. ¿Cómo es la F₁?',o:['Todas púrpuras y con genotipo Pp','Todas púrpuras y con genotipo PP','Tres púrpuras por cada blanca','La mitad púrpuras y la mitad blancas'],w:'Cada descendiente recibe una P y una p. Todos son Pp y se expresa el dominante. El blanco reaparece en la F₂.',p:7},
+{b:1,q:'En el cruce Pp × Pp, con dominancia completa, ¿qué proporciones se esperan?',o:['Fenotípica 3:1 y genotípica 1:2:1','Fenotípica 1:2:1 y genotípica 3:1','Fenotípica 3:1 y genotípica 3:1','Fenotípica 1:2:1 y genotípica 1:2:1'],w:'Salen 1 PP, 2 Pp y 1 pp (1:2:1). Como PP y Pp se ven iguales, el fenotipo queda 3:1.',p:8},
+{b:1,q:'¿Qué gametos produce una planta RrYy si los dos genes se reparten de forma independiente?',o:['RY, Ry, rY y ry, a partes iguales','Solo RY y ry, a partes iguales','Rr e Yy, a partes iguales','RR, rr, YY e yy, a partes iguales'],w:'Cada gameto lleva un alelo de cada gen. Con dos genes heterocigotos salen cuatro combinaciones, ¼ de cada.',p:9},
+{b:1,q:'Se cruzan RrYy × RrYy. El amarillo (Y) domina sobre el verde y la forma redonda (R), sobre la rugosa. ¿Qué fracción de la descendencia será amarilla y rugosa?',o:['3/16','9/16','1/16','4/16'],w:'¾ amarilla × ¼ rugosa = 3/16. Los 9/16 son las amarillas redondas.',p:10},
+{b:1,q:'¿Qué condición permite obtener la proporción 9:3:3:1 en el cruce de los guisantes?',o:['Que los dos genes estén en cromosomas distintos','Que los dos genes estén muy juntos en un cromosoma','Que uno de los genes enmascare el efecto del otro','Que uno de los genes tenga un alelo letal'],w:'Al estar en cromosomas distintos, heredar uno no afecta a la probabilidad de heredar el otro.',p:9},
+{b:1,q:'En un cruce entre dos padres puros para rasgos opuestos, ¿qué dice la ley de dominancia?',o:['Que en la F₁ solo aparece una de las formas del rasgo','Que en la F₁ aparecen las dos formas por igual','Que en la F₁ aparece una forma intermedia','Que el alelo recesivo se pierde a partir de la F₁'],w:'En el fenotipo de la F₁ solo se ve el alelo dominante. El recesivo sigue ahí y puede reaparecer en la F₂.',p:10},
+{b:1,q:'«Cuando un individuo produce gametos, las copias de un gen se separan y cada gameto recibe solo una». ¿Qué ley es?',o:['La ley de segregación','La ley de dominancia','La ley de la segregación independiente','La ley de la uniformidad de la F₁'],w:'Es la segunda ley: habla de los dos alelos de un mismo gen. La tercera habla de genes diferentes.',p:10},
+{b:1,q:'¿Qué hecho de la meiosis explica la ley de la segregación independiente?',o:['Las tétradas pueden alinearse de formas distintas en la meiosis I','Las cromátidas hermanas se separan en la meiosis II','El ADN se replica una sola vez antes de la meiosis','Los gametos resultantes tienen la mitad de cromosomas'],w:'Como cada pareja de homólogos se coloca al azar respecto a las demás, los genes de cromosomas distintos se combinan libremente.',p:11},
+{b:1,q:'¿Cuándo se expresa un alelo recesivo, si hay dominancia completa y el gen es autosómico?',o:['Solo cuando hay dos copias de él','Siempre que haya al menos una copia','Solo cuando acompaña a un alelo dominante','Solo cuando procede de la madre'],w:'Con una sola copia queda tapado por el dominante. Por eso solo se ve en aa.',p:12},
+{b:1,q:'Dos padres son portadores sanos de albinismo (A/a). ¿Qué probabilidad hay de que un hijo sea también portador sano?',o:['1/2','1/4','3/4','2/3'],w:'A/a × A/a da ¼ A/A, ½ A/a y ¼ a/a. El ¼ es la probabilidad de ser albino, y los ¾, la de tener pigmento.',p:14},
+{b:1,q:'¿Qué transformación permite la tirosinasa en el melanocito?',o:['La de la tirosina en melanina','La de la melanina en tirosina','La de la treonina en lisina','La del ARNm en polipéptido'],w:'Si las dos copias del gen son defectuosas, la vía se bloquea y no hay melanina: albinismo.',p:15},
+{b:1,q:'¿Por qué una persona A/a tiene pigmentación normal?',o:['Porque una copia funcional produce suficiente enzima','Porque el alelo a también da una enzima funcional','Porque el alelo a no se copia en ARNm','Porque la melanina se forma sin necesidad de la enzima'],w:'La enzima que fabrica el alelo A basta y tapa el fallo del alelo a. Por eso a es recesivo.',p:15},
+{b:2,q:'El color de la flor de Mirabilis tiene dominancia incompleta. ¿Qué se obtiene al cruzar dos plantas rosas?',o:['1 roja : 2 rosas : 1 blanca','3 rojas : 1 blanca','1 roja : 1 blanca','Todas rosas'],w:'El heterocigoto es rosa, así que la proporción fenotípica coincide con la genotípica: 1:2:1.',p:16},
+{b:2,q:'¿Qué distingue a la codominancia de la dominancia incompleta?',o:['Los dos alelos se expresan a la vez, sin mezclarse','Los dos alelos dan un fenotipo intermedio','Un alelo oculta por completo al otro','Un gen oculta el efecto de otro gen'],w:'En la codominancia se ven los dos fenotipos, como en el grupo AB. El intermedio (rosa) es dominancia incompleta.',p:17},
+{b:2,q:'Un padre de genotipo AO y una madre BO tienen hijos. ¿Qué grupos sanguíneos son posibles?',o:['A, B, AB y O','Solo AB','Solo A y B','A, B y AB, pero no O'],w:'Salen AB, AO, BO y OO, un 25 % cada uno.',p:17},
+{b:2,q:'¿Por qué los rasgos recesivos ligados al X se ven más en hombres?',o:['Porque tienen un solo X y les basta un alelo recesivo','Porque heredan de su madre dos copias del alelo','Porque el cromosoma Y lleva otra copia del alelo','Porque reciben siempre el cromosoma X de su padre'],w:'En la mujer, el otro X puede llevar un alelo dominante que enmascara al recesivo. El hombre no tiene esa segunda copia.',p:17},
+{b:2,q:'Al cruzar ratones amarillos heterocigotos, Cuénot obtenía 2 amarillos por cada no amarillo. ¿Por qué no 3:1?',o:['Porque los homocigotos amarillos mueren','Porque los ratones no amarillos mueren','Porque el color amarillo es recesivo','Porque el color depende de dos genes'],w:'Falta el ¼ de homocigotos YY. Entre los que sobreviven quedan 2 Yy amarillos por cada yy.',p:19},
+{b:2,q:'¿Cómo actúa el alelo amarillo (Y) de los ratones de Cuénot?',o:['Es dominante para el color y recesivo para la muerte','Es recesivo para el color y dominante para la muerte','Es dominante para el color y para la muerte','Es recesivo para el color y para la muerte'],w:'Una copia basta para el color amarillo, pero hacen falta dos para que el ratón muera.',p:19},
+{b:2,q:'¿Qué es la epistasis?',o:['Un gen enmascara el efecto de otro gen','Un alelo enmascara a otro del mismo gen','Dos alelos del mismo gen se expresan a la vez','Un gen provoca la muerte de quien lo porta'],w:'El que tapa es el gen epistático y el tapado, el hipostático. Si ocurre entre alelos del mismo gen, es dominancia.',p:20},
+{b:2,q:'En el ejemplo de epistasis 9:7, el pigmento necesita las enzimas A y B. ¿Qué planta tendrá flores moradas?',o:['AaBb','AAbb','aaBB','aabb'],w:'Hace falta al menos una copia funcional de cada gen. A las otras tres les falta la enzima A, la B o las dos.',p:21},
+{b:2,q:'Dos plantas blancas, AAbb y aaBB, dan una F₁ morada. ¿Por qué?',o:['Porque cada una aporta la enzima que le falta a la otra','Porque el color blanco es dominante sobre el morado','Porque una mutación nueva repara la vía del pigmento','Porque los alelos a y b forman juntos el pigmento'],w:'Es la complementación: la F₁ es AaBb y tiene las dos enzimas.',p:21}];
+const $=i=>document.getElementById(i),K='test-tema10-v1',f=(x,d=2)=>x.toFixed(d).replace('.',',');
+let S;const fresh=()=>({seed:Math.floor(Math.random()*1e9)+1,ans:Array(30).fill(null),done:false});
+const rng=s=>()=>{s=(s+0x6D2B79F5)|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const mix=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const order=()=>{const r=rng(S.seed),pos=mix(Q.map((_,i)=>i%4),r);return Q.map((_,i)=>{const a=mix([1,2,3],r);a.splice(pos[i],0,0);return a})};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}window.claude?.hot?.snapshot(()=>S)};
+const score=()=>{const ok=S.ans.filter(a=>a===0).length,bl=S.ans.filter(a=>a===null).length,no=30-ok-bl,pt=ok-no*.33;return{ok,no,bl,pt,n:Math.max(0,pt/30*10)}};
+function draw(){
+ const O=order();let h='',b=-1;
+ Q.forEach((q,i)=>{const a=S.ans[i];
+  if(q.b!==b){b=q.b;h+=`<h2 data-b="${b}">${B[b]}</h2>`}
+  h+=`<fieldset id="p${i+1}" class="${S.done?'done':''}" data-ok="${a===0}"><legend>${i+1}. ${q.q}</legend>`+O[i].map((k,j)=>{const m=S.done?(k===0?'ok':a===k?'no':''):'';
+   return `<label class="${m}"><input type="radio" name="q${i}" id="q${i}o${k}" value="${k}" ${a===k?'checked':''} ${S.done?'disabled':''}><span>${'ABCD'[j]}. ${q.o[k]}</span>${m?`<em>${m==='ok'?(a===0?'Tu respuesta, correcta':'Correcta'):'Tu respuesta'}</em>`:''}</label>`}).join('')
+  +(S.done?`<p class="why"><b>${a===0?'Acierto.':a===null?'En blanco.':'Fallo.'}</b> ${q.w}<small>Apuntes, página ${q.p}</small></p>`:`<button type="button" class="clr" data-c="${i}" ${a===null?'hidden':''}>Dejar en blanco</button>`)+'</fieldset>'});
+ $('qs').innerHTML=h;status();result()}
+function status(){
+ $('peas').innerHTML=S.ans.map((a,i)=>{const c=S.done?(a===null?'':a===0?'ok':'no'):a===null?'':'on',t=S.done?(a===null?'en blanco':a===0?'acertada':'fallada'):a===null?'sin contestar':'contestada';return `<a href="#p${i+1}" class="${c}" aria-label="Pregunta ${i+1}, ${t}">${i+1}</a>`}).join('');
+ $('prog').textContent=`${S.ans.filter(a=>a!==null).length} de 30 contestadas`;$('bar').hidden=S.done}
+function result(){
+ $('res').hidden=!S.done;if(!S.done)return;const s=score();
+ $('nota').textContent=f(s.n);$('cuenta').innerHTML=`<b>${s.ok} aciertos, ${s.no} fallos y ${s.bl} en blanco</b>`;
+ $('detalle').textContent=`${s.ok} − ${s.no} × 0,33 = ${f(s.pt).replace('-','−')} puntos de 30`+(s.pt<0?'. La nota mínima es 0.':'');
+ $('bloques').innerHTML=B.map((t,b)=>{const ix=Q.map((q,i)=>i).filter(i=>Q[i].b===b),g=ix.filter(i=>S.ans[i]===0).length;return `<div class="bl"><span>${t}</span><b>${g} de ${ix.length}</b><i><b style="width:${g/ix.length*100}%"></b></i></div>`}).join('');
+ $('solo').textContent='Ver solo fallos y blancos';$('solo').hidden=s.ok===30}
+const ask=v=>{$('ask').hidden=!v;$('fin').hidden=v;$('prog').hidden=v};
+const grade=()=>{S.done=true;ask(false);save();draw();$('res').scrollIntoView();$('res').focus({preventScroll:true})};
+$('qs').addEventListener('change',e=>{const m=/^q(\d+)$/.exec(e.target.name);if(!m||S.done)return;S.ans[+m[1]]=+e.target.value;document.querySelector(`[data-c="${m[1]}"]`).hidden=false;ask(false);status();save()});
+$('qs').addEventListener('click',e=>{const c=e.target.dataset.c;if(c===undefined)return;S.ans[+c]=null;document.querySelectorAll(`[name=q${c}]`).forEach(x=>x.checked=false);e.target.hidden=true;status();save()});
+$('fin').onclick=()=>{const n=S.ans.filter(a=>a===null).length;if(!n)return grade();$('askt').textContent=n===1?'Queda 1 pregunta en blanco.':`Quedan ${n} preguntas en blanco.`;ask(true);$('si').focus()};
+$('si').onclick=grade;$('nos').onclick=()=>ask(false);
+$('otra').onclick=()=>{S=fresh();save();draw();scrollTo(0,0)};
+$('solo').onclick=()=>{const on=$('solo').textContent.startsWith('Ver solo');$('solo').textContent=on?'Ver todas las preguntas':'Ver solo fallos y blancos';
+ document.querySelectorAll('fieldset').forEach(x=>x.hidden=on&&x.dataset.ok==='true');
+ document.querySelectorAll('main h2').forEach(x=>x.hidden=on&&!Q.some((q,i)=>q.b==x.dataset.b&&S.ans[i]!==0))};
+const good=d=>d&&d.seed&&Array.isArray(d.ans)&&d.ans.length===30&&d.ans.every(a=>a===null||[0,1,2,3].includes(a));
+const start=d=>{if(!good(d)){d=null;try{d=JSON.parse(localStorage.getItem(K))}catch{}}S=good(d)?{seed:d.seed,ans:d.ans,done:!!d.done}:fresh();save();draw()};
+const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
